@@ -97,4 +97,4 @@ nextflow run main.nf
 
 ## Author
 
-Built as part of a precision oncology and bioinformatics workflow engineering portfolio project.
+Dr. Agnish Reddy
